@@ -17,6 +17,7 @@ spec:
       labels:
         app: build-sim-backend
     spec:
+      automountServiceAccountToken: false
       containers:
         - name: backend
           image: "{{ .Values.image.registry }}/build-sim-backend:{{ .Values.image.tag }}"
